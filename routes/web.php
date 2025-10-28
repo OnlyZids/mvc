@@ -5,6 +5,9 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', function () {
     return view('welcome');
 });
+Route::get('/', function () {
+    return view('beranda_tiket');
+});
 
 Route::get('/beranda', function () {
     return view('beranda');
@@ -67,4 +70,9 @@ return view('profil', ['nama' => $nama]);
 // ini adalah route dengan multiple parameter
 Route::get('/produk/{kategori}/{id}', function ($kategori, $id) { 
 return "Kategori: <b>$kategori</b> <br> ID Produk: <b>$id</b>"; 
+}); 
+
+// ini tugas membuat tugas tiket wisata
+Route::get('/tiket/{tempat}/{harga}', function ($tempat, $harga) { 
+return view('tiket', ['tempat' => $tempat, 'harga' => $harga]); 
 }); 
