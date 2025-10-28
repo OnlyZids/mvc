@@ -8,7 +8,7 @@
     <title>Form Produk</title>
     
     <style>
-        /* Fallback background color */
+        /* ini css body style */
         body {
             background-color: #f0f8ff; /* AliceBlue */
         }

@@ -58,3 +58,13 @@ Route::patch('/produk/update-harga', function (Request $request) {
     return "Harga produk berhasil diperbarui menjadi <b>Rp$hargaBaru</b> 
 (tanpa mengubah data lain)."; 
 }); 
+
+// ini adalah route dengan parameter
+Route::get('/profil/{nama}', function ($nama) { 
+return view('profil', ['nama' => $nama]); 
+});
+
+// ini adalah route dengan multiple parameter
+Route::get('/produk/{kategori}/{id}', function ($kategori, $id) { 
+return "Kategori: <b>$kategori</b> <br> ID Produk: <b>$id</b>"; 
+}); 
